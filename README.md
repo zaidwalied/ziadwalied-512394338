@@ -6,3 +6,6 @@ The program allows users to enter student information and display it.
 
 ## Author
 ziadwalied
+## Project Features
+- Add student information
+- Display student information
