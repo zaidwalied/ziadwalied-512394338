@@ -1,7 +1,6 @@
 students = []
 
-print("Welcome to Student Management System - Version 1")
-
+print("Welcome to Student Management System - Version 1 - Main")
 name = input("Enter Student Name: ")
 student_id = input("Enter Student ID: ")
 department = input("Enter Department: ")
